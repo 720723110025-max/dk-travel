@@ -18,7 +18,7 @@ nav {
     align-items: center;
     gap: 12px;
     padding: 10px;
-    background-color: teal;
+    background-color:blanchedalmond;
     color: white;
 }
 
@@ -60,12 +60,10 @@ button {
     color: white;
     cursor: pointer;
 }
-
 button:hover {
     background-color: rgb(27, 16, 180);
     color: white;
 }
-
 footer {
     padding-top: 36px;
     padding-right: 6%;
