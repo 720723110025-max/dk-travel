@@ -106,7 +106,6 @@ footer {
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 24px;
-    max-width: 1200px;
     margin-top: 0;
     margin-right: auto;
     margin-bottom: 24px;
@@ -159,7 +158,6 @@ footer a:hover {
 }
 
 .copyright {
-    max-width: 1200px;
     margin-top: 0;
     margin-right: auto;
     margin-bottom: 0;
