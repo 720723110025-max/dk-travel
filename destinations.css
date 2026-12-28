@@ -220,3 +220,60 @@ footer a:hover {
         text-align: left;
     }
 }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0 4% 30px;
+}
+
+.cards > div {
+    width: auto;
+    min-width: 0;
+}
+
+.footer-left,
+.quick-links,
+.footer-right {
+    flex: 1 1 200px;
+    width: auto;
+    min-width: 0;
+}
+
+nav > div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .page-title {
+        font-size: 28px;
+    }
+
+    .footer-left,
+    .quick-links,
+    .footer-right {
+        flex-basis: 100%;
+        text-align: left;
+    }
+}
