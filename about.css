@@ -24,7 +24,6 @@ nav {
     color: gold;
     font-size: 24px;
 }
-
 nav a {
     margin: 8px;
     color: black;
@@ -42,23 +41,6 @@ h1 {
 h2 {
     color: teal;
 }
-
-.btn {
-    margin-top: 16px;
-    padding-top: 12px;
-    padding-right: 20px;
-    padding-bottom: 12px;
-    padding-left: 20px;
-    border-radius: 6px;
-    background-color: teal;
-    color: white;
-    text-decoration: none;
-}
-
-.btn:hover {
-    background-color:blue;
-    color: white;
-}
 .about-cards {
     display: flex;
     gap: 20px;
@@ -67,7 +49,6 @@ h2 {
 .card {
     background-color: white;
     padding: 20px;
-    width: 33.33%;
     border: 1px solid lightgray;
     border-radius: 10px;
     text-align: center;
@@ -178,6 +159,11 @@ footer a:hover {
     padding-left: 6%;
 }
 
+.about-page .btn {
+    display: table;
+    margin: auto ;
+}
+
 .about-page h1,p {
     text-align: center;
 }
@@ -187,9 +173,38 @@ footer a:hover {
     margin-bottom: 20px;
     line-height: 1.6;
 }
-.serve{
+.service-cards {
     display: flex;
-    justify-content: space-between ;
+    gap: 20px;
+}
+.service-card {
+    background-color: white;
+    text-align: center;
+}
+
+.service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.service-card h3 {
+    margin: 16px;
+    color: teal;
+    font-size: 20px;
+}
+
+.service-card p {
+    margin: 10px;
+    line-height: 1.5;
+}
+.mission-points {
+    margin: 12px;
+    padding-left: 24px;
+}
+
+.mission-points li {
+    margin-bottom: 8px;
+    line-height: 1.5;
 }
 
 body  h2 {
