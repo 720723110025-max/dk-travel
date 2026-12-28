@@ -62,7 +62,7 @@ button {
 }
 
 button:hover {
-    background-color: darkslategray;
+    background-color: rgb(27, 16, 180);
     color: white;
 }
 
@@ -189,6 +189,12 @@ form input[type="tel"] {
     padding: 10px;
     border: 1px solid lightgray;
     border-radius: 5px;
+}
+
+form button {
+    display: block;
+    width: 100%;
+    margin-top: 16px;
 }
 
 @media (max-width: 600px) {
