@@ -27,13 +27,13 @@ nav {
     font-size: 24px;
 }
 
-nav a {
+.nav-links a {
     margin: 8px;
     color: black;
     text-decoration: none;
 }
 
-nav a:hover {
+.nav-links a:hover {
     color: blue;
 }
 
@@ -152,10 +152,6 @@ footer a:hover {
     padding-left: 6%;
 }
 
-.page-content p {
-    text-align: center;
-}
-
 .contact {
     width: 100%;
     margin: auto;
@@ -208,13 +204,13 @@ form input[type="tel"] {
         text-align: center;
     }
 
-    nav div {
+    .nav-links {
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
     }
 
-    nav a {
+    .nav-links a {
         display: inline-block;
         margin: 5px;
     }
@@ -290,7 +286,7 @@ form input[type="tel"] {
     min-width: 0;
 }
 
-nav > div:last-child {
+.nav-links {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -302,7 +298,7 @@ nav > div:last-child {
         text-align: center;
     }
 
-    nav a {
+    .nav-links a {
         margin: 5px;
     }
 
